@@ -252,6 +252,14 @@
         transition: transform 0.5s var(--ease);
       }
 
+      /* Slider proyek */
+      #project-scroll {
+        scrollbar-width: none;
+      }
+      #project-scroll::-webkit-scrollbar {
+        display: none;
+      }
+
       .dot {
         transition:
           background 0.25s ease,
@@ -741,14 +749,14 @@
         <h2 class="text-3xl sm:text-4xl font-bold">Beberapa Karya Terbaru</h2>
       </div>
 
+      <!-- SLIDER -->
       <div
         id="project-scroll"
-        class="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-8"
+        class="max-w-6xl mx-auto flex gap-6 overflow-x-auto snap-x snap-mandatory py-4 mb-4"
       >
         <!-- PROJECT 1 -->
         <article
-          class="project-card rounded-2xl border border-base-800 bg-base-900 overflow-hidden"
-          data-reveal="up"
+          class="project-card shrink-0 snap-start w-full sm:w-[calc(50%_-_12px)] lg:w-[calc((100%_-_48px)/3)] rounded-2xl border border-base-800 bg-base-900 overflow-hidden"
         >
           <div
             class="relative h-44 bg-gradient-to-br from-violet-500/30 to-sky-400/20 overflow-hidden"
@@ -791,9 +799,7 @@
 
         <!-- PROJECT 2 -->
         <article
-          class="project-card rounded-2xl border border-base-800 bg-base-900 overflow-hidden"
-          data-reveal="up"
-          style="transition-delay: 100ms"
+          class="project-card shrink-0 snap-start w-full sm:w-[calc(50%_-_12px)] lg:w-[calc((100%_-_48px)/3)] rounded-2xl border border-base-800 bg-base-900 overflow-hidden"
         >
           <div
             class="relative h-44 bg-gradient-to-br from-sky-400/30 to-violet-500/20 overflow-hidden"
@@ -833,18 +839,17 @@
           </div>
         </article>
 
+        
         <!-- PROJECT 3 -->
         <article
-          class="project-card rounded-2xl border border-base-800 bg-base-900 overflow-hidden"
-          data-reveal="up"
-          style="transition-delay: 200ms"
+        class="project-card shrink-0 snap-start w-full sm:w-[calc(50%_-_12px)] lg:w-[calc((100%_-_48px)/3)] rounded-2xl border border-base-800 bg-base-900 overflow-hidden"
         >
-          <div
-            class="relative h-44 bg-gradient-to-br from-violet-500/30 to-sky-400/20 overflow-hidden"
+        <div
+        class="relative h-44 bg-gradient-to-br from-sky-400/30 to-violet-500/20 overflow-hidden"
           >
             <img
-              src="img/gass.png"
-              alt="Gass"
+            src="img/sipjut.png"
+              alt="SIPJUT"
               class="project-img absolute inset-0 flex items-center justify-center text-5xl"
             />
             <span
@@ -854,99 +859,93 @@
           </div>
 
           <div class="p-5">
-            <h3 class="font-semibold text-lg mb-1">Gass</h3>
-            <p class="text-ink-500 text-sm mb-3">
-              Sistem Monitoring Gas Berbasis ESP8266, MQ-2, Firebase Realtime
-              Database
-            </p>
-            <a
-              href="#"
-              class="text-violet-300 text-sm inline-flex items-center gap-1 hover:text-violet-200"
-            >
-              Lihat Proyek
-              <svg
-                width="12"
-                height="12"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <path d="M7 17 17 7M7 7h10v10" />
-              </svg>
-            </a>
-          </div>
-        </article>
-
-        <!-- PROJECT 4 -->
-        <article
-          class="project-card rounded-2xl border border-base-800 bg-base-900 overflow-hidden"
-          data-reveal="up"
-          style="transition-delay: 200ms"
-        >
-          <div
-            class="relative h-44 bg-gradient-to-br from-violet-500/30 to-sky-400/20 overflow-hidden"
-          >
-            <img
-              src="img/sipjut.png"
-              alt="Gass"
-              class="project-img absolute inset-0 flex items-center justify-center text-5xl"
-            />
-            <span
-              class="absolute top-3 left-3 text-xs font-mono bg-base-950/70 px-2 py-1 rounded text-violet-300"
-              >04</span
-            >
-          </div>
-
-          <div class="p-5">
             <h3 class="font-semibold text-lg mb-1">SIPJUT</h3>
             <p class="text-ink-500 text-sm mb-3">
               Sistem Informasi Penyetoran Judul Tugas Besar
             </p>
             <a
-              href="#"
-              class="text-violet-300 text-sm inline-flex items-center gap-1 hover:text-violet-200"
+            href="#"
+            class="text-violet-300 text-sm inline-flex items-center gap-1 hover:text-violet-200"
             >
-              Lihat Proyek
-              <svg
-                width="12"
-                height="12"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <path d="M7 17 17 7M7 7h10v10" />
-              </svg>
-            </a>
-          </div>
-        </article>
+            Lihat Proyek
+            <svg
+            width="12"
+            height="12"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            >
+            <path d="M7 17 17 7M7 7h10v10" />
+          </svg>
+        </a>
+      </div>
+    </article>
 
-        <!-- PROJECT  -->
+    <!-- PROJECT 4 -->
+    <article
+      class="project-card shrink-0 snap-start w-full sm:w-[calc(50%_-_12px)] lg:w-[calc((100%_-_48px)/3)] rounded-2xl border border-base-800 bg-base-900 overflow-hidden"
+    >
+      <div
+        class="relative h-44 bg-gradient-to-br from-violet-500/30 to-sky-400/20 overflow-hidden"
+      >
+        <img
+          src="img/gass.png"
+          alt="Gass"
+          class="project-img absolute inset-0 flex items-center justify-center text-5xl"
+        />
+        <span
+          class="absolute top-3 left-3 text-xs font-mono bg-base-950/70 px-2 py-1 rounded text-violet-300"
+          >04</span
+        >
+      </div>
+
+      <div class="p-5">
+        <h3 class="font-semibold text-lg mb-1">Gass</h3>
+        <p class="text-ink-500 text-sm mb-3">
+          Sistem Monitoring Gas Berbasis ESP8266, MQ-2, Firebase Realtime
+          Database
+        </p>
+        <a
+          href="#"
+          class="text-violet-300 text-sm inline-flex items-center gap-1 hover:text-violet-200"
+        >
+          Lihat Proyek
+          <svg
+            width="12"
+            height="12"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M7 17 17 7M7 7h10v10" />
+          </svg>
+        </a>
+      </div>
+    </article>
+
+        <!-- PROJECT 5 -->
         <article
-          class="project-card rounded-2xl border border-base-800 bg-base-900 overflow-hidden"
-          data-reveal="up"
-          style="transition-delay: 200ms"
+          class="project-card shrink-0 snap-start w-full sm:w-[calc(50%_-_12px)] lg:w-[calc((100%_-_48px)/3)] rounded-2xl border border-base-800 bg-base-900 overflow-hidden"
         >
           <div
             class="relative h-44 bg-gradient-to-br from-violet-500/30 to-sky-400/20 overflow-hidden"
           >
             <img
               src="img/absensi.png"
-              alt="Gass"
+              alt="Absensi QR"
               class="project-img absolute inset-0 flex items-center justify-center text-5xl"
             />
             <span
               class="absolute top-3 left-3 text-xs font-mono bg-base-950/70 px-2 py-1 rounded text-violet-300"
-              >04</span
+              >05</span
             >
           </div>
 
           <div class="p-5">
             <h3 class="font-semibold text-lg mb-1">Absensi QR</h3>
-            <p class="text-ink-500 text-sm mb-3">
-              Sistem Absensi QR Online
-            </p>
+            <p class="text-ink-500 text-sm mb-3">Sistem Absensi QR Online</p>
             <a
               href="#"
               class="text-violet-300 text-sm inline-flex items-center gap-1 hover:text-violet-200"
@@ -967,7 +966,44 @@
         </article>
       </div>
 
-      <div class="flex justify-center gap-2" id="dots"></div>
+      <!-- KONTROL SLIDER -->
+      <div class="flex items-center justify-center gap-4">
+        <button
+          id="prev"
+          aria-label="Proyek sebelumnya"
+          class="w-10 h-10 rounded-lg border border-base-800 bg-base-900 flex items-center justify-center text-ink-300 hover:border-violet-400 hover:text-white transition disabled:opacity-30 disabled:pointer-events-none"
+        >
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="m15 18-6-6 6-6" />
+          </svg>
+        </button>
+
+        <div class="flex items-center gap-2" id="dots"></div>
+
+        <button
+          id="next"
+          aria-label="Proyek berikutnya"
+          class="w-10 h-10 rounded-lg border border-base-800 bg-base-900 flex items-center justify-center text-ink-300 hover:border-violet-400 hover:text-white transition disabled:opacity-30 disabled:pointer-events-none"
+        >
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="m9 18 6-6-6-6" />
+          </svg>
+        </button>
+      </div>
     </section>
 
     <!-- BLOG -->
@@ -1336,30 +1372,60 @@
           .forEach((el) => barIO.observe(el));
       }, 50);
 
-      /* PROJECT DOTS */
-      const cards = document.querySelectorAll("#project-scroll .project-card");
+      /* PROJECT SLIDER */
+      const track = document.getElementById("project-scroll");
+      const cards = track.querySelectorAll(".project-card");
       const dotsWrap = document.getElementById("dots");
+      const prevBtn = document.getElementById("prev");
+      const nextBtn = document.getElementById("next");
 
-      cards.forEach((_, i) => {
-        const d = document.createElement("span");
-        d.className =
-          "dot w-2.5 h-2.5 rounded-full bg-base-800 cursor-pointer" +
-          (i === 0 ? " active" : "");
+      const perView = () =>
+        window.innerWidth >= 1024 ? 3 : window.innerWidth >= 640 ? 2 : 1;
+      const stepSize = () => cards[0].offsetWidth + 24; // 24 = gap-6
+      const pageCount = () => Math.max(1, cards.length - perView() + 1);
 
-        d.addEventListener("click", () => {
-          cards[i].scrollIntoView({
-            behavior: "smooth",
-            block: "nearest",
-            inline: "center",
-          });
-          dotsWrap
-            .querySelectorAll(".dot")
-            .forEach((x) => x.classList.remove("active"));
-          d.classList.add("active");
-        });
+      function buildDots() {
+        dotsWrap.innerHTML = "";
+        for (let i = 0; i < pageCount(); i++) {
+          const d = document.createElement("button");
+          d.setAttribute("aria-label", "Ke proyek " + (i + 1));
+          d.className =
+            "dot w-2.5 h-2.5 rounded-full bg-base-800 cursor-pointer";
+          d.addEventListener("click", () =>
+            track.scrollTo({ left: i * stepSize(), behavior: "smooth" }),
+          );
+          dotsWrap.appendChild(d);
+        }
+        updateSlider();
+      }
 
-        dotsWrap.appendChild(d);
-      });
+      function updateSlider() {
+        const max = track.scrollWidth - track.clientWidth;
+        const atStart = track.scrollLeft <= 4;
+        const atEnd = track.scrollLeft >= max - 4;
+
+        let index = Math.round(track.scrollLeft / stepSize());
+        if (atEnd) index = pageCount() - 1;
+        index = Math.min(index, pageCount() - 1);
+
+        dotsWrap
+          .querySelectorAll(".dot")
+          .forEach((d, i) => d.classList.toggle("active", i === index));
+
+        prevBtn.disabled = atStart;
+        nextBtn.disabled = atEnd;
+      }
+
+      prevBtn.addEventListener("click", () =>
+        track.scrollBy({ left: -stepSize(), behavior: "smooth" }),
+      );
+      nextBtn.addEventListener("click", () =>
+        track.scrollBy({ left: stepSize(), behavior: "smooth" }),
+      );
+
+      track.addEventListener("scroll", updateSlider, { passive: true });
+      window.addEventListener("resize", buildDots);
+      buildDots();
     </script>
   </body>
 </html>
