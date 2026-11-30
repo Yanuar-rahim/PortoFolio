@@ -3,9 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
     <title>La Ode Yanuar Rahim — Web Developer</title>
-
     <meta
       name="description"
       content="Portofolio Yanuar, Web Developer dan Mikrokontroler."
@@ -21,7 +19,6 @@
 
     <!-- Tailwind -->
     <script src="https://cdn.tailwindcss.com"></script>
-
     <script>
       tailwind.config = {
         theme: {
@@ -34,25 +31,15 @@
                 800: "#1B1B29",
                 700: "#23233361",
               },
-
               violet: {
                 300: "#B7A7FF",
                 400: "#8C6FFF",
                 500: "#7C5CFC",
                 600: "#5F3EE0",
               },
-
-              sky: {
-                400: "#4F8CFF",
-              },
-
-              ink: {
-                100: "#F5F5F7",
-                300: "#C7C7D6",
-                500: "#9C9CB0",
-              },
+              sky: { 400: "#4F8CFF" },
+              ink: { 100: "#F5F5F7", 300: "#C7C7D6", 500: "#9C9CB0" },
             },
-
             fontFamily: {
               sans: ["Sora", "ui-sans-serif", "sans-serif"],
               mono: ['"JetBrains Mono"', "ui-monospace", "monospace"],
@@ -66,29 +53,23 @@
       :root {
         --ease: cubic-bezier(0.16, 1, 0.3, 1);
       }
-
       html {
         scroll-behavior: smooth;
       }
-
       body {
         background: #0a0a12;
         font-family: "Sora", sans-serif;
       }
-
       ::selection {
         background: #7c5cfc;
         color: #fff;
       }
-
       ::-webkit-scrollbar {
         width: 10px;
       }
-
       ::-webkit-scrollbar-track {
         background: #0a0a12;
       }
-
       ::-webkit-scrollbar-thumb {
         background: #23233a;
         border-radius: 6px;
@@ -123,7 +104,6 @@
       .nav-link {
         position: relative;
       }
-
       .nav-link::after {
         content: "";
         position: absolute;
@@ -134,7 +114,6 @@
         background: linear-gradient(90deg, #7c5cfc, #4f8cff);
         transition: width 0.25s var(--ease);
       }
-
       .nav-link.active::after,
       .nav-link:hover::after {
         width: 100%;
@@ -142,17 +121,14 @@
 
       .grad-btn {
         background: linear-gradient(135deg, #7c5cfc, #4f8cff);
-
         transition:
           transform 0.15s ease,
           box-shadow 0.25s ease;
       }
-
       .grad-btn:hover {
         box-shadow: 0 12px 30px -10px rgba(124, 92, 252, 0.6);
         transform: translateY(-2px);
       }
-
       .grad-btn:active {
         transform: translateY(0) scale(0.98);
       }
@@ -163,7 +139,6 @@
           border-color 0.2s ease,
           background 0.2s ease;
       }
-
       .ghost-btn:hover {
         border-color: #8c6fff;
         background: rgba(140, 111, 255, 0.08);
@@ -173,27 +148,21 @@
       [data-reveal] {
         opacity: 0;
       }
-
       [data-reveal="up"] {
         transform: translateY(28px);
       }
-
       [data-reveal="left"] {
         transform: translateX(-28px);
       }
-
       [data-reveal="right"] {
         transform: translateX(28px);
       }
-
       [data-reveal="scale"] {
         transform: scale(0.9);
       }
-
       [data-reveal].is-visible {
         opacity: 1;
         transform: none;
-
         transition:
           opacity 0.8s var(--ease),
           transform 0.8s var(--ease);
@@ -201,14 +170,11 @@
 
       [data-stagger] > * {
         opacity: 0;
-
         transform: translateY(18px);
-
         transition:
           opacity 0.6s var(--ease),
           transform 0.6s var(--ease);
       }
-
       [data-stagger].is-visible > * {
         opacity: 1;
         transform: none;
@@ -219,12 +185,10 @@
         100% {
           transform: translateY(0);
         }
-
         50% {
           transform: translateY(-14px);
         }
       }
-
       .float {
         animation: float-y 5s ease-in-out infinite;
       }
@@ -234,12 +198,10 @@
         100% {
           transform: rotate(0deg) scale(1);
         }
-
         50% {
           transform: rotate(8deg) scale(1.05);
         }
       }
-
       .blob {
         animation: blob-spin 10s ease-in-out infinite;
       }
@@ -249,19 +211,16 @@
         100% {
           opacity: 1;
         }
-
         50% {
           opacity: 0.3;
         }
       }
-
       .pulse-dot {
         animation: pulse-dot 1.6s ease-in-out infinite;
       }
 
       .skill-bar {
         width: 0;
-
         transition: width 1.2s var(--ease);
       }
 
@@ -270,10 +229,8 @@
           transform 0.2s var(--ease),
           box-shadow 0.2s ease;
       }
-
       .tech-badge:hover {
         transform: translateY(-6px) rotate(-4deg);
-
         box-shadow: 0 10px 24px -10px rgba(124, 92, 252, 0.5);
       }
 
@@ -283,19 +240,14 @@
           border-color 0.3s ease,
           box-shadow 0.3s ease;
       }
-
       .project-card:hover {
         transform: translateY(-8px);
-
         border-color: #8c6fff;
-
         box-shadow: 0 24px 48px -24px rgba(124, 92, 252, 0.35);
       }
-
       .project-card:hover .project-img {
         transform: scale(1.06);
       }
-
       .project-img {
         transition: transform 0.5s var(--ease);
       }
@@ -305,12 +257,9 @@
           background 0.25s ease,
           width 0.25s ease;
       }
-
       .dot.active {
         background: #8c6fff;
-
         width: 22px;
-
         border-radius: 9999px;
       }
 
@@ -320,22 +269,17 @@
           background 0.2s ease,
           color 0.2s ease;
       }
-
       .social-ico:hover {
         transform: translateY(-4px);
-
         background: #8c6fff;
-
         color: #fff;
       }
 
       #squiggle path {
         stroke-dasharray: 120;
         stroke-dashoffset: 120;
-
         animation: draw 1.6s var(--ease) 1.2s forwards;
       }
-
       @keyframes draw {
         to {
           stroke-dashoffset: 0;
@@ -347,21 +291,15 @@
         *::before,
         *::after {
           animation-duration: 0.001ms !important;
-
           animation-iteration-count: 1 !important;
-
           transition-duration: 0.001ms !important;
-
           scroll-behavior: auto !important;
         }
-
         [data-reveal],
         [data-stagger] > * {
           opacity: 1 !important;
-
           transform: none !important;
         }
-
         .skill-bar {
           transition: none !important;
         }
@@ -387,19 +325,12 @@
         </a>
 
         <nav class="hidden md:flex gap-8 text-sm text-ink-300">
-          <a href="#home" class="nav-link active hover:text-ink-100">
-            Beranda
-          </a>
-
-          <a href="#about" class="nav-link hover:text-ink-100"> Tentang </a>
-
-          <a href="#skills" class="nav-link hover:text-ink-100"> Skill </a>
-
-          <a href="#projects" class="nav-link hover:text-ink-100"> Proyek </a>
-
-          <a href="#blog" class="nav-link hover:text-ink-100"> Blog </a>
-
-          <a href="#contact" class="nav-link hover:text-ink-100"> Kontak </a>
+          <a href="#home" class="nav-link active hover:text-ink-100">Beranda</a>
+          <a href="#about" class="nav-link hover:text-ink-100">Tentang</a>
+          <a href="#skills" class="nav-link hover:text-ink-100">Skill</a>
+          <a href="#projects" class="nav-link hover:text-ink-100">Proyek</a>
+          <a href="#blog" class="nav-link hover:text-ink-100">Blog</a>
+          <a href="#contact" class="nav-link hover:text-ink-100">Kontak</a>
         </nav>
       </div>
     </header>
@@ -420,12 +351,10 @@
             <circle cx="25" cy="5" r="2" />
             <circle cx="45" cy="5" r="2" />
             <circle cx="65" cy="5" r="2" />
-
             <circle cx="5" cy="25" r="2" />
             <circle cx="25" cy="25" r="2" />
             <circle cx="45" cy="25" r="2" />
             <circle cx="65" cy="25" r="2" />
-
             <circle cx="5" cy="45" r="2" />
             <circle cx="25" cy="45" r="2" />
             <circle cx="45" cy="45" r="2" />
@@ -446,7 +375,6 @@
             >
               WEB DEVELOPER
             </p>
-
             <p
               data-reveal="up"
               class="inline-block text-xs font-medium tracking-wide bg-violet-500/15 text-violet-300 px-3 py-1.5 rounded-full border border-violet-500/30"
@@ -461,12 +389,10 @@
             class="text-4xl sm:text-6xl font-bold leading-[1.1] mb-3"
           >
             Hai, saya
-
             <span
               class="bg-gradient-to-r from-violet-400 to-sky-400 bg-clip-text text-transparent"
+              >Yanuar</span
             >
-              Yanuar
-            </span>
           </h1>
 
           <h2
@@ -496,7 +422,6 @@
               class="grad-btn flex items-center gap-2 text-white font-medium px-6 py-3.5 rounded-lg"
             >
               Lihat Karya Saya
-
               <svg
                 width="15"
                 height="15"
@@ -579,6 +504,29 @@
               >
                 <img src="img/Git.png" width="28" alt="Git" />
               </span>
+
+              <!-- Firebase -->
+              <span
+                class="tech-badge w-11 h-11 rounded-xl bg-[#FFCA28]/15 border border-[#FFCA28]/30 flex items-center justify-center"
+              >
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg"
+                  width="28"
+                  alt="Firebase"
+                />
+              </span>
+
+              <!-- Vercel -->
+              <span
+                class="tech-badge w-11 h-11 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center"
+              >
+                <img
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg"
+                  width="26"
+                  alt="Vercel"
+                  style="filter: invert(1)"
+                />
+              </span>
             </div>
           </div>
         </div>
@@ -595,7 +543,6 @@
           ></div>
 
           <!-- FOTO PROFIL -->
-          <!-- UKURAN DIPERBESAR -->
           <div
             class="float relative w-80 sm:w-96 lg:w-[32rem] aspect-square rounded-3xl bg-base-900 border border-base-800 overflow-hidden"
           >
@@ -627,10 +574,9 @@
             style="animation-delay: 0.6s"
           >
             <div class="flex items-center justify-between mb-2">
-              <span class="text-xs text-ink-500 flex items-center gap-1.5">
-                &lt;/&gt; Kode
-              </span>
-
+              <span class="text-xs text-ink-500 flex items-center gap-1.5"
+                >&lt;/&gt; Kode</span
+              >
               <span
                 class="w-2 h-2 rounded-full bg-emerald-400 pulse-dot"
               ></span>
@@ -661,9 +607,9 @@
           </h2>
 
           <p class="text-ink-300 leading-relaxed max-w-md mb-8">
-            Dengan pengalaman di pengembangan web dan Proyek IoT, saya membantu bisnis dan
-            individu mewujudkan ide mereka lewat kode yang rapi dan ramah
-            pengguna.
+            Dengan pengalaman di pengembangan web dan Proyek IoT, saya membantu
+            bisnis dan individu mewujudkan ide mereka lewat kode yang rapi dan
+            ramah pengguna.
           </p>
 
           <a
@@ -671,7 +617,6 @@
             class="ghost-btn inline-flex items-center gap-2 border border-base-800 px-5 py-3 rounded-lg font-medium"
           >
             Kenali Saya Lebih Jauh
-
             <svg
               width="14"
               height="14"
@@ -703,9 +648,7 @@
                 <path d="M3 10h18M8 2v4M16 2v4" />
               </svg>
             </div>
-
             <p class="text-3xl font-bold count" data-target="2">0</p>
-
             <p class="text-ink-500 text-sm">Tahun Pengalaman</p>
           </div>
 
@@ -726,9 +669,7 @@
                 <path d="M4 13v6a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-6" />
               </svg>
             </div>
-
             <p class="text-3xl font-bold count" data-target="24">0</p>
-
             <p class="text-ink-500 text-sm">Proyek Selesai</p>
           </div>
 
@@ -749,9 +690,7 @@
                 <path d="M4 21c0-4 4-6 8-6s8 2 8 6" />
               </svg>
             </div>
-
             <p class="text-3xl font-bold count" data-target="7">0</p>
-
             <p class="text-ink-500 text-sm">Klien Senang</p>
           </div>
 
@@ -771,11 +710,9 @@
                 <path d="M12 2 4 6v6c0 5 4 8.5 8 10 4-1.5 8-5 8-10V6l-8-4Z" />
               </svg>
             </div>
-
             <p class="text-3xl font-bold">
-              <span class="count" data-target="90"> 0 </span>%
+              <span class="count" data-target="90">0</span>%
             </p>
-
             <p class="text-ink-500 text-sm">Kepuasan Klien</p>
           </div>
         </div>
@@ -788,7 +725,6 @@
         <p class="text-xs font-medium tracking-wide text-violet-400 mb-3">
           SKILL SAYA
         </p>
-
         <h2 class="text-3xl sm:text-4xl font-bold">
           Teknologi yang Saya Kuasai
         </h2>
@@ -806,7 +742,6 @@
         <p class="text-xs font-medium tracking-wide text-violet-400 mb-3">
           PROYEK PILIHAN
         </p>
-
         <h2 class="text-3xl sm:text-4xl font-bold">Beberapa Karya Terbaru</h2>
       </div>
 
@@ -822,31 +757,28 @@
           <div
             class="relative h-44 bg-gradient-to-br from-violet-500/30 to-sky-400/20 overflow-hidden"
           >
-          
-          <img src="img/tokoyani.png"
-          class="project-img absolute inset-0 flex items-center justify-center text-5xl"
-          >
-        </img>
-        <span
-          class="absolute top-3 left-3 text-xs font-mono bg-base-950/70 px-2 py-1 rounded text-violet-300"
-        >
-          01
-        </span>
+            <img
+              src="img/tokoyani.png"
+              alt="Toko Yani"
+              class="project-img absolute inset-0 flex items-center justify-center text-5xl"
+            />
+            <span
+              class="absolute top-3 left-3 text-xs font-mono bg-base-950/70 px-2 py-1 rounded text-violet-300"
+              >01</span
+            >
           </div>
 
           <div class="p-5">
             <h3 class="font-semibold text-lg mb-1">Toko Yani</h3>
-
             <p class="text-ink-500 text-sm mb-3">
-              Sistem Informasi Monitoring Dan Evaluasi Pada Penjualan Toko Yani Berbasis Web
+              Sistem Informasi Monitoring Dan Evaluasi Pada Penjualan Toko Yani
+              Berbasis Web
             </p>
-
             <a
               href="#"
               class="text-violet-300 text-sm inline-flex items-center gap-1 hover:text-violet-200"
             >
               Lihat Proyek
-
               <svg
                 width="12"
                 height="12"
@@ -870,31 +802,27 @@
           <div
             class="relative h-44 bg-gradient-to-br from-sky-400/30 to-violet-500/20 overflow-hidden"
           >
-          
-          <img src="img/simotor.png"
-          class="project-img absolute inset-0 flex items-center justify-center text-5xl"
-          >
-        </img>
-        <span
-          class="absolute top-3 left-3 text-xs font-mono bg-base-950/70 px-2 py-1 rounded text-violet-300"
-        >
-          02
-        </span>
+            <img
+              src="img/simotor.png"
+              alt="Simotor"
+              class="project-img absolute inset-0 flex items-center justify-center text-5xl"
+            />
+            <span
+              class="absolute top-3 left-3 text-xs font-mono bg-base-950/70 px-2 py-1 rounded text-violet-300"
+              >02</span
+            >
           </div>
 
           <div class="p-5">
             <h3 class="font-semibold text-lg mb-1">Simotor</h3>
-
             <p class="text-ink-500 text-sm mb-3">
-              Sistem Monitoring Stok Motor Berbasis RFID & IoT
+              Sistem Monitoring Stok Motor Berbasis RFID &amp; IoT
             </p>
-
             <a
               href="#"
               class="text-violet-300 text-sm inline-flex items-center gap-1 hover:text-violet-200"
             >
               Lihat Proyek
-
               <svg
                 width="12"
                 height="12"
@@ -918,31 +846,28 @@
           <div
             class="relative h-44 bg-gradient-to-br from-violet-500/30 to-sky-400/20 overflow-hidden"
           >
-          
-          <img src="img/gass.png"
-          class="project-img absolute inset-0 flex items-center justify-center text-5xl"
-          >
-        </img>
-        <span
-          class="absolute top-3 left-3 text-xs font-mono bg-base-950/70 px-2 py-1 rounded text-violet-300"
-        >
-          03
-        </span>
+            <img
+              src="img/gass.png"
+              alt="Gass"
+              class="project-img absolute inset-0 flex items-center justify-center text-5xl"
+            />
+            <span
+              class="absolute top-3 left-3 text-xs font-mono bg-base-950/70 px-2 py-1 rounded text-violet-300"
+              >03</span
+            >
           </div>
 
           <div class="p-5">
             <h3 class="font-semibold text-lg mb-1">Gass</h3>
-
             <p class="text-ink-500 text-sm mb-3">
-              Sistem Monitoring Gas Berbasis ESP8266, MQ-2, Firebase Realtime Database
+              Sistem Monitoring Gas Berbasis ESP8266, MQ-2, Firebase Realtime
+              Database
             </p>
-
             <a
               href="#"
               class="text-violet-300 text-sm inline-flex items-center gap-1 hover:text-violet-200"
             >
               Lihat Proyek
-
               <svg
                 width="12"
                 height="12"
@@ -967,7 +892,6 @@
         <p class="text-xs font-medium tracking-wide text-violet-400 mb-3">
           TULISAN
         </p>
-
         <h2 class="text-3xl sm:text-4xl font-bold">
           Catatan dari Proses Ngoding
         </h2>
@@ -979,13 +903,12 @@
           class="rounded-2xl border border-base-800 bg-base-900 p-6 hover:border-violet-500/50 transition-colors"
         >
           <p class="text-xs text-ink-500 mb-2">12 Agustus 2026</p>
-
           <h3 class="font-semibold mb-2">
             Kapan sebaiknya mulai belajar coding?
           </h3>
-
           <p class="text-ink-500 text-sm">
-            Tidak waktu spesifik, semua sesuai keinginan dan niat dari diri sendiri.
+            Tidak waktu spesifik, semua sesuai keinginan dan niat dari diri
+            sendiri.
           </p>
         </a>
 
@@ -994,11 +917,9 @@
           class="rounded-2xl border border-base-800 bg-base-900 p-6 hover:border-violet-500/50 transition-colors"
         >
           <p class="text-xs text-ink-500 mb-2">2 Juli 2026</p>
-
           <h3 class="font-semibold mb-2">
             Tantangan yang di hadapi selama ngoding?
           </h3>
-
           <p class="text-ink-500 text-sm">
             Paling sering Laptop lemot atau jaringan yang lemot.
           </p>
@@ -1009,11 +930,7 @@
           class="rounded-2xl border border-base-800 bg-base-900 p-6 hover:border-violet-500/50 transition-colors"
         >
           <p class="text-xs text-ink-500 mb-2">15 Mei 2026</p>
-
-          <h3 class="font-semibold mb-2">
-            Cara memperbaiki bug dengan cepat?
-          </h3>
-
+          <h3 class="font-semibold mb-2">Cara memperbaiki bug dengan cepat?</h3>
           <p class="text-ink-500 text-sm">
             Zaman sekarang ada AI, yang penting tau apa yang di bikin.
           </p>
@@ -1043,7 +960,6 @@
             class="grad-btn inline-flex items-center gap-2 text-white font-medium px-6 py-3.5 rounded-lg mb-10"
           >
             Hubungi Saya
-
             <svg
               width="15"
               height="15"
@@ -1110,7 +1026,13 @@
               >
                 <rect x="3" y="3" width="18" height="18" rx="5" />
                 <circle cx="12" cy="12" r="4" />
-                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                <circle
+                  cx="17.5"
+                  cy="6.5"
+                  r="1"
+                  fill="currentColor"
+                  stroke="none"
+                />
               </svg>
             </a>
           </div>
@@ -1138,7 +1060,8 @@
           </svg>
 
           <p class="text-ink-300 leading-relaxed mb-5">
-            Program harus ditulis agar dapat dibaca oleh manusia, dan hanya secara kebetulan dapat dijalankan oleh mesin
+            Program harus ditulis agar dapat dibaca oleh manusia, dan hanya
+            secara kebetulan dapat dijalankan oleh mesin
           </p>
 
           <div class="flex items-center gap-3">
@@ -1147,10 +1070,7 @@
             >
               HA
             </div>
-
-            <div>
-              <p class="font-medium text-sm">Harold Abelson</p>
-            </div>
+            <div><p class="font-medium text-sm">Harold Abelson</p></div>
           </div>
         </div>
       </div>
@@ -1165,43 +1085,28 @@
 
     <!-- JAVASCRIPT -->
     <script>
-      /* =========================
-         REDUCED MOTION
-      ========================= */
-
+      /* REDUCED MOTION */
       const reduceMotion = window.matchMedia(
         "(prefers-reduced-motion: reduce)",
       ).matches;
 
-      /* =========================
-         HEADER + SCROLL PROGRESS
-      ========================= */
-
+      /* HEADER + SCROLL PROGRESS */
       const header = document.getElementById("site-header");
-
       const progress = document.getElementById("progress");
 
       function onScroll() {
         header.classList.toggle("scrolled", window.scrollY > 20);
-
         const h = document.documentElement;
-
         const scrollPercent =
           (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
-
         progress.style.width = scrollPercent + "%";
       }
 
       document.addEventListener("scroll", onScroll, { passive: true });
-
       onScroll();
 
-      /* =========================
-         NAV ACTIVE
-      ========================= */
-
+      /* NAV ACTIVE */
       const navLinks = document.querySelectorAll(".nav-link");
-
       const sections = [
         "home",
         "about",
@@ -1218,55 +1123,38 @@
               const link = document.querySelector(
                 `.nav-link[href="#${entry.target.id}"]`,
               );
-
               if (link) {
                 navLinks.forEach((l) => l.classList.remove("active"));
-
                 link.classList.add("active");
               }
             }
           });
         },
-        {
-          threshold: 0.5,
-        },
+        { threshold: 0.5 },
       );
 
       sections.forEach((section) => {
-        if (section) {
-          navIO.observe(section);
-        }
+        if (section) navIO.observe(section);
       });
 
-      /* =========================
-         REVEAL ANIMATION
-      ========================= */
-
+      /* REVEAL ANIMATION */
       const io = new IntersectionObserver(
         (entries) => {
           entries.forEach((e) => {
             if (e.isIntersecting) {
               e.target.classList.add("is-visible");
-
               io.unobserve(e.target);
             }
           });
         },
-        {
-          threshold: 0.2,
-        },
+        { threshold: 0.2 },
       );
 
       document
         .querySelectorAll("[data-reveal], [data-stagger]")
-        .forEach((el) => {
-          io.observe(el);
-        });
+        .forEach((el) => io.observe(el));
 
-      /* =========================
-         COUNTERS
-      ========================= */
-
+      /* COUNTERS */
       const counters = document.querySelectorAll(".count");
 
       const countIO = new IntersectionObserver(
@@ -1275,30 +1163,21 @@
             if (!entry.isIntersecting) return;
 
             const el = entry.target;
-
             const target = parseInt(el.dataset.target, 10);
 
             if (reduceMotion) {
               el.textContent = target;
-
               countIO.unobserve(el);
-
               return;
             }
 
             let start = null;
-
             const duration = 1400;
 
             function step(ts) {
-              if (!start) {
-                start = ts;
-              }
-
+              if (!start) start = ts;
               const progressT = Math.min((ts - start) / duration, 1);
-
               el.textContent = Math.floor(progressT * target);
-
               if (progressT < 1) {
                 requestAnimationFrame(step);
               } else {
@@ -1307,129 +1186,64 @@
             }
 
             requestAnimationFrame(step);
-
             countIO.unobserve(el);
           });
         },
-        {
-          threshold: 0.5,
-        },
+        { threshold: 0.5 },
       );
 
       counters.forEach((c) => countIO.observe(c));
 
-      /* =========================
-         SKILLS
-      ========================= */
-
+      /* SKILLS */
       const skills = [
-        {
-          name: "HTML",
-          pct: 95,
-        },
-
-        {
-          name: "Python",
-          pct: 85,
-        },
-
-        {
-          name: "Node.js",
-          pct: 80,
-        },
-
-        {
-          name: "CSS",
-          pct: 90,
-        },
-
-        {
-          name: "PHP",
-          pct: 90,
-        },
-
-        {
-          name: "Tailwind CSS",
-          pct: 80,
-        },
-
-        {
-          name: "JavaScript",
-          pct: 90,
-        },
-
-        {
-          name: "Laravel",
-          pct: 95,
-        },
-
-        {
-          name: "Git",
-          pct: 85,
-        },
+        { name: "HTML", pct: 95 },
+        { name: "Python", pct: 85 },
+        { name: "Node.js", pct: 80 },
+        { name: "CSS", pct: 90 },
+        { name: "PHP", pct: 90 },
+        { name: "Tailwind CSS", pct: 80 },
+        { name: "JavaScript", pct: 90 },
+        { name: "Laravel", pct: 95 },
+        { name: "Git", pct: 85 },
+        { name: "Firebase", pct: 80 },
+        { name: "Vercel", pct: 75 },
       ];
 
       const grid = document.getElementById("skills-grid");
 
       skills.forEach((s, i) => {
         const wrap = document.createElement("div");
-
         wrap.setAttribute("data-reveal", "up");
-
         wrap.style.transitionDelay = (i % 3) * 80 + "ms";
 
         wrap.innerHTML = `
-
           <div class="flex justify-between text-sm mb-2">
-
-            <span class="font-medium">
-              ${s.name}
-            </span>
-
-            <span class="text-ink-500">
-              ${s.pct}%
-            </span>
-
+            <span class="font-medium">${s.name}</span>
+            <span class="text-ink-500">${s.pct}%</span>
           </div>
-
-
           <div class="h-2 rounded-full bg-base-800 overflow-hidden">
-
-            <div
-              class="skill-bar h-full rounded-full bg-gradient-to-r from-violet-500 to-sky-400"
-              data-pct="${s.pct}"
-            ></div>
-
+            <div class="skill-bar h-full rounded-full bg-gradient-to-r from-violet-500 to-sky-400" data-pct="${s.pct}"></div>
           </div>
-
         `;
 
         grid.appendChild(wrap);
-
         io.observe(wrap);
       });
 
-      /* =========================
-         SKILL BAR ANIMATION
-      ========================= */
-
+      /* SKILL BAR ANIMATION */
       const barIO = new IntersectionObserver(
         (entries) => {
           entries.forEach((e) => {
             if (e.isIntersecting) {
               const bar = e.target.querySelector(".skill-bar");
-
               requestAnimationFrame(() => {
                 bar.style.width = bar.dataset.pct + "%";
               });
-
               barIO.unobserve(e.target);
             }
           });
         },
-        {
-          threshold: 0.3,
-        },
+        { threshold: 0.3 },
       );
 
       setTimeout(() => {
@@ -1438,17 +1252,12 @@
           .forEach((el) => barIO.observe(el));
       }, 50);
 
-      /* =========================
-         PROJECT DOTS
-      ========================= */
-
+      /* PROJECT DOTS */
       const cards = document.querySelectorAll("#project-scroll .project-card");
-
       const dotsWrap = document.getElementById("dots");
 
       cards.forEach((_, i) => {
         const d = document.createElement("span");
-
         d.className =
           "dot w-2.5 h-2.5 rounded-full bg-base-800 cursor-pointer" +
           (i === 0 ? " active" : "");
@@ -1459,11 +1268,9 @@
             block: "nearest",
             inline: "center",
           });
-
           dotsWrap
             .querySelectorAll(".dot")
             .forEach((x) => x.classList.remove("active"));
-
           d.classList.add("active");
         });
 
